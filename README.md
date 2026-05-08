@@ -1,0 +1,2 @@
+# trde
+Learn Trading easily
